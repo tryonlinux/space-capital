@@ -90,3 +90,7 @@ systems while fighting off pirates is what this game grew from. Thank you, Piete
 
 SpaceCap is its own game: its design, story, characters, art and code are original. None of
 Space Trader's code was used or looked at.
+
+---
+
+🤖 Built with [Claude Code](https://claude.com/claude-code)
