@@ -9,9 +9,7 @@ are real-time arcade dogfights.
 
 Live at **[spacecap.tryonlinux.com](https://spacecap.tryonlinux.com)**.
 
-A sibling of [Par for the Chem](https://parchem.tryonlinux.com) and
-[ChemMove](https://chemmove.tryonlinux.com). No build step, no dependencies, no framework:
-static files served by a Cloudflare Worker.
+No build step, no dependencies, no framework: static files served by a Cloudflare Worker.
 
 ## Playing
 
