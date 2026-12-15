@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SpaceCap: Space Capital — a space trading game</title>
+  <meta name="description" content="Haul cargo between 22 stations, buy low and sell high, pay off Grandma's debt, upgrade your freighter and fight pirates in real-time dogfights. A free keyboard space trading game in your browser.">
+  <meta name="theme-color" content="#05060c">
+  <link rel="canonical" href="https://spacecap.tryonlinux.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SpaceCap">
+  <meta property="og:title" content="SpaceCap: Space Capital">
+  <meta property="og:description" content="Trade between 22 stations, pay off the Corvane Trust and dogfight pirates. A space trading game in your browser.">
+  <meta property="og:url" content="https://spacecap.tryonlinux.com/">
+  <meta property="og:image" content="https://spacecap.tryonlinux.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A freighter on a starry sector map of trading stations">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SpaceCap: Space Capital">
+  <meta name="twitter:description" content="Trade between 22 stations, pay off the Corvane Trust and dogfight pirates. A space trading game in your browser.">
+  <meta name="twitter:image" content="https://spacecap.tryonlinux.com/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="SpaceCap">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "SpaceCap: Space Capital",
+    "url": "https://spacecap.tryonlinux.com/",
+    "image": "https://spacecap.tryonlinux.com/og-image.png",
+    "description": "A space trading game. Haul cargo between 22 stations on a sector map, buy low and sell high, pay off your grandmother's debt to the Corvane Trust, upgrade your freighter, earn a Core license and buy Docking Ring 7. Pirate fights are real-time arcade dogfights. Ten save slots and a best-runs board, all in the browser.",
+    "genre": ["Trading", "Simulation", "Action"],
+    "applicationCategory": "Game",
+    "gamePlatform": "Web browser",
+    "playMode": "SinglePlayer",
+    "operatingSystem": "Any",
+    "inLanguage": "en",
+    "author": { "@type": "Person", "name": "Jordan Tryon" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <main class="stage">
+    <div class="screen">
+      <canvas id="c" tabindex="0" aria-label="SpaceCap game screen. Play with the keyboard or the on-screen controls."></canvas>
+      <noscript><p class="noscript">SpaceCap needs JavaScript to run.</p></noscript>
+    </div>
+
+    <!-- On-screen controls, shown on touch screens. game.js switches between the two sets. -->
+    <div class="pad" id="pad" aria-hidden="true">
+      <div class="pad-menu">
+        <div class="dpad">
+          <button class="pb up" data-key="Up">▲</button>
+          <button class="pb left" data-key="Left">◀</button>
+          <button class="pb right" data-key="Right">▶</button>
+          <button class="pb down" data-key="Down">▼</button>
+        </div>
+        <div class="pad-side">
+          <div class="ctx" id="padCtx"></div>
+          <div class="pad-row">
+            <button class="pb wide back" data-key="Esc">BACK</button>
+            <button class="pb wide ok" data-key="&#13;">OK</button>
+          </div>
+        </div>
+      </div>
+      <div class="pad-fight">
+        <div class="stick" id="stick"><div class="knob" id="knob"></div></div>
+        <div class="pad-side">
+          <div class="pad-row">
+            <button class="pb small" data-key="p">II</button>
+            <button class="pb small" data-key="j">JUMP</button>
+            <button class="pb small" data-key="x">MSL</button>
+          </div>
+          <div class="pad-row">
+            <button class="pb wide brake" data-hold="s">BRAKE</button>
+            <button class="pb fire" data-hold=" ">FIRE</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>SpaceCap</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <a class="foot-link" href="https://github.com/tryonlinux/space-capital" target="_blank" rel="noopener noreferrer">
+      <svg class="gh" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      Source on GitHub</a>
+    <span class="sep" aria-hidden="true">·</span>
+    <span>Also try <a class="foot-link" href="https://parchem.tryonlinux.com/">Par for the Chem ⛳</a> and <a class="foot-link" href="https://chemmove.tryonlinux.com/">ChemMove ⚗️</a></span>
+    <span class="sep" aria-hidden="true">·</span>
+    <span>Enjoying it? Support it with a <a class="foot-link" href="https://buymeacoffee.com/tryomas" target="_blank" rel="noopener noreferrer">coffee</a>.</span>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spacecap.tryonlinux.com/sitemap.xml
